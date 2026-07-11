@@ -1,10 +1,45 @@
-export const navigation = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Experience", href: "#experience" },
-  { label: "Contact", href: "#contact" },
+export type NavigationItem = {
+  label: string;
+  href: string;
+};
+
+export type Skill = {
+  name: string;
+  level: number;
+};
+
+export type SkillGroup = {
+  title: string;
+  icon: string;
+  description: string;
+  skills: Skill[];
+};
+
+export type Project = {
+  title: string;
+  slug: string;
+  category: string;
+  description: string;
+  stack: string[];
+  highlights: string[];
+  preview: string[];
+  featured?: boolean;
+};
+
+export type ExperienceItem = {
+  period: string;
+  title: string;
+  company: string;
+  summary: string;
+  highlights: string[];
+};
+
+export const navigation: NavigationItem[] = [
+  { label: "Home", href: "/" },
+  { label: "Work", href: "/work" },
+  { label: "About", href: "/about" },
+  { label: "Learning", href: "/learning" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const profile = {
@@ -43,7 +78,7 @@ export const profile = {
   ],
 };
 
-export const skillGroups = [
+export const skillGroups: SkillGroup[] = [
   {
     title: "Frontend Systems",
     icon: "Code2",
@@ -94,44 +129,41 @@ export const skillGroups = [
   },
 ];
 
-export const projects = [
+export const projects: Project[] = [
   {
     title: "Healthcare Management App",
+    slug: "healthcare-management-app",
     category: "Healthtech Platform",
     description:
       "A modern healthcare application built with TypeScript, Next.js, Tailwind CSS, and Appwrite, focused on appointment workflows, patient-facing clarity, and secure dashboard operations for everyday medical use.",
     stack: ["TypeScript", "Next.js", "Tailwind CSS", "Appwrite"],
     highlights: ["Appointment booking flow", "Patient and admin dashboards", "Appwrite-powered data handling"],
     preview: ["Appointments", "Patient Portal", "Care Records"],
-    href: "#contact",
-    accent: "from-emerald-400/30 via-cyan-400/18 to-sky-400/12",
     featured: true,
   },
   {
     title: "Library Management System",
+    slug: "library-management-system",
     category: "Operations System",
     description:
       "A library workflow platform built with Vue.js, JavaScript, Tailwind CSS, and Node.js for managing catalog visibility, borrow and return cycles, and smoother day-to-day admin control.",
     stack: ["Vue.js", "JavaScript", "Tailwind CSS", "Node.js"],
     highlights: ["Book issue and return flow", "Catalog and inventory tracking", "Administrative control panels"],
     preview: ["Book Catalog", "Borrow Logs", "Admin Access"],
-    href: "#contact",
-    accent: "from-violet-400/28 via-fuchsia-400/16 to-cyan-300/12",
   },
   {
     title: "E-Commerce Storefront",
+    slug: "e-commerce-storefront",
     category: "Commerce Platform",
     description:
       "A responsive e-commerce application built with Vue.js, JavaScript, Tailwind CSS, and Node.js, designed around product discovery, cart flow, and a cleaner customer purchase journey.",
     stack: ["Vue.js", "JavaScript", "Tailwind CSS", "Node.js"],
     highlights: ["Product browsing and filters", "Cart and checkout journey", "Order management workflow"],
     preview: ["Product Grid", "Cart Flow", "Order Queue"],
-    href: "#contact",
-    accent: "from-amber-300/24 via-pink-400/16 to-fuchsia-500/16",
   },
 ];
 
-export const experience = [
+export const experience: ExperienceItem[] = [
   {
     period: "Today",
     title: "Frontend Experience Design",
@@ -168,6 +200,6 @@ export const contact = {
   },
   secondaryCta: {
     label: "Jump to Projects",
-    href: "#projects",
+    href: "/work",
   },
 };

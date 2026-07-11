@@ -1,28 +1,39 @@
-# Bilal Portfolio
+# M Bilal Shah Gillani — Portfolio
 
-Modern, responsive business website for Zepra Tech built with Vue 3, JavaScript, Vue Router, and custom CSS.
+A typography-led creative developer portfolio built with Next.js, React, TypeScript, GSAP, and Tailwind CSS.
 
-## Features
+## Active application
 
-- Vue 3 + Vue Router
-- Component-based structure
-- Responsive sticky navbar with active links and mobile menu
-- Premium dark/light visual system with gradients and glass cards
-- Home, About, Services, Work, and Contact routes
-- Smooth scrolling, section reveal animations, and scroll-to-top button
-- Portfolio filtering, animated counters, FAQ accordion
-- Contact form and newsletter form validation
-- SEO-friendly page titles and descriptions
+The default scripts run the Next.js portfolio. It includes:
 
-## Project Setup
+- Editorial home page
+- Work index and statically generated project detail pages
+- About and experience page
+- Learning archive
+- Contact page
+- Accessible full-screen navigation
+- Reduced-motion support
+- Sitemap, robots, canonical, Open Graph, Twitter, and Person structured data
+
+The earlier Vue/Vite application remains in `src/` and is available through the `legacy:*` scripts.
+
+## Development
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+## Verification
+
+```bash
+npm run typecheck
+npm run build
+```
+
+## Production
 
 ```bash
 npm run build
+npm run start
 ```
