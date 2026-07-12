@@ -23,6 +23,9 @@ export type Project = {
   stack: string[];
   highlights: string[];
   preview: string[];
+  image?: string;
+  imageAlt?: string;
+  liveUrl?: string;
   featured?: boolean;
 };
 
@@ -131,6 +134,24 @@ export const skillGroups: SkillGroup[] = [
 
 export const projects: Project[] = [
   {
+    title: "LaunchMind AI",
+    slug: "launchmind-ai",
+    category: "AI Startup Platform",
+    description:
+      "A focused AI workspace that helps founders, students, and early teams turn raw ideas into startup-ready plans. LaunchMind brings idea analysis, feasibility reports, pitch-deck preparation, competitor research, SWOT analysis, and MVP planning into one clear product experience.",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "AI Workflows"],
+    highlights: [
+      "Idea analysis and feasibility reporting",
+      "Pitch decks, competitor research, and SWOT analysis",
+      "Structured MVP planning from a single workspace",
+    ],
+    preview: ["Feasibility Report", "Pitch Deck", "MVP Plan"],
+    image: "/projects/launchmind-og.jpg",
+    imageAlt: "LaunchMind AI startup planning workspace preview",
+    liveUrl: "https://launchmind.app",
+    featured: true,
+  },
+  {
     title: "Healthcare Management App",
     slug: "healthcare-management-app",
     category: "Healthtech Platform",
@@ -139,7 +160,6 @@ export const projects: Project[] = [
     stack: ["TypeScript", "Next.js", "Tailwind CSS", "Appwrite"],
     highlights: ["Appointment booking flow", "Patient and admin dashboards", "Appwrite-powered data handling"],
     preview: ["Appointments", "Patient Portal", "Care Records"],
-    featured: true,
   },
   {
     title: "Library Management System",

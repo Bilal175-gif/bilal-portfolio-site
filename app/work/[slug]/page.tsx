@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
     title: project.title,
     description: project.description,
     alternates: { canonical: `/work/${project.slug}` },
+    openGraph: project.image ? { images: [{ url: project.image, alt: project.imageAlt }] } : undefined,
   };
 }
 
@@ -66,6 +67,20 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             <strong>{project.stack.join(" / ")}</strong>
           </div>
         </div>
+
+        {project.liveUrl && (
+          <a
+            className="project-story__live-link"
+            href={project.liveUrl}
+            target="_blank"
+            rel="noreferrer"
+            data-reveal
+          >
+            <span>Live product</span>
+            <strong>Visit launchmind.app</strong>
+            <span aria-hidden="true">↗</span>
+          </a>
+        )}
 
         <div className="project-story__focus" data-reveal>
           <span>Functional focus</span>

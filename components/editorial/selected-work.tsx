@@ -16,7 +16,7 @@ export function SelectedWork({ projects, showHeading = true }: SelectedWorkProps
       {showHeading && (
         <div className="section-heading" data-reveal>
           <h2 id="work-title">Built for clarity. Shaped with motion.</h2>
-          <p>Three product-focused builds spanning healthcare, operations, and commerce.</p>
+          <p>Four product-focused builds spanning AI, healthcare, operations, and commerce.</p>
         </div>
       )}
       <ProjectIndex projects={projects} />

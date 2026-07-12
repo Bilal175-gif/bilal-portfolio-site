@@ -17,17 +17,31 @@ export const metadata: Metadata = {
   },
   description: profile.tagline,
   alternates: { canonical: "/" },
+  icons: {
+    icon: [{ url: "/bilal-shah-portrait.png", type: "image/png" }],
+    shortcut: "/bilal-shah-portrait.png",
+    apple: "/bilal-shah-portrait.png",
+  },
   openGraph: {
     type: "website",
     url: siteUrl,
     title: "M Bilal Shah Gillani — Creative Frontend Developer",
     description: profile.tagline,
     siteName: "M Bilal Shah Gillani Portfolio",
+    images: [
+      {
+        url: "/bilal-shah-portrait.png",
+        width: 1254,
+        height: 1254,
+        alt: `Portrait of ${profile.name}`,
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "M Bilal Shah Gillani — Creative Frontend Developer",
     description: profile.tagline,
+    images: ["/bilal-shah-portrait.png"],
   },
 };
 
@@ -43,6 +57,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
     name: profile.name,
     jobTitle: profile.role,
     url: siteUrl,
+    image: `${siteUrl}/bilal-shah-portrait.png`,
     sameAs: [profile.linkedin],
     address: {
       "@type": "PostalAddress",

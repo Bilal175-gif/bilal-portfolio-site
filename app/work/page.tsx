@@ -18,7 +18,7 @@ export default function WorkPage() {
         index="01"
         eyebrow="Selected work"
         title="Product builds with a clear point of view."
-        description="An editorial index of healthcare, operations, and commerce projects built across modern frontend stacks."
+        description="An editorial index of AI, healthcare, operations, and commerce projects built across modern frontend stacks."
       />
       <SelectedWork projects={projects} />
       <ContactFooter />

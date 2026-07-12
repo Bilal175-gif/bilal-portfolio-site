@@ -1,6 +1,5 @@
 import Image from "next/image";
 
-import portrait from "@/src/assets/imp.jpeg";
 import { SectionLabel } from "@/components/editorial/section-label";
 import { profile } from "@/content/profile";
 
@@ -21,7 +20,7 @@ export function AboutProfile({ full = false }: AboutProfileProps) {
       <div className="about-profile__body">
         <figure className="portrait" data-reveal>
           <Image
-            src={portrait}
+            src="/bilal-shah-portrait.png"
             alt={`Portrait of ${profile.name}`}
             fill
             sizes="(max-width: 767px) 100vw, 42vw"
