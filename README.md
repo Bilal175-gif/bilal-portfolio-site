@@ -37,3 +37,7 @@ npm run build
 npm run build
 npm run start
 ```
+
+---
+## Built for BlogReach
+SEO outreach for this project via [BlogReach](https://blogreach.com) — the guest-posting marketplace.
